@@ -16,41 +16,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
     closeBtn.addEventListener('click', closeMenu);
 
-    // قفل المنيو عند الضغط على الروابط
-    document.querySelectorAll('.side-link').forEach(link => {
-        link.addEventListener('click', closeMenu);
+    // أنيميشن الظهور المتتالي عند التحميل (Hero Section)
+    const revealElements = document.querySelectorAll('.animate-reveal');
+    revealElements.forEach((el, index) => {
+        setTimeout(() => {
+            el.classList.add('reveal-visible');
+        }, 300 * index);
     });
 
-    // أنيميشن الظهور عند السكرول
-    const observerOptions = { threshold: 0.2 };
-    
-    const observer = new IntersectionObserver((entries) => {
+    // أنيميشن الظهور عند السكرول (Scroll Reveal)
+    const scrollObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('reveal-visible');
             }
         });
-    }, observerOptions);
+    }, { threshold: 0.1 });
 
-    document.querySelectorAll('.scroll-reveal-left, .scroll-reveal-right').forEach(el => {
-        observer.observe(el);
+    document.querySelectorAll('.about-visual, .about-text').forEach(el => {
+        el.classList.add('animate-reveal');
+        scrollObserver.observe(el);
     });
 
-    // تفعيل السكشن النشط
-    window.addEventListener('scroll', () => {
-        let current = "";
-        const sections = document.querySelectorAll("section");
-        sections.forEach((section) => {
-            const sectionTop = section.offsetTop;
-            if (pageYOffset >= sectionTop - 150) {
-                current = section.getAttribute("id");
-            }
-        });
-
-        document.querySelectorAll(".nav-item").forEach((li) => {
-            li.classList.remove("active");
-            if (li.getAttribute("href").includes(current)) {
-                li.classList.add("active");
+    // سكرول ناعم للينكات
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                closeMenu();
+                target.scrollIntoView({ behavior: 'smooth' });
             }
         });
     });

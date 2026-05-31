@@ -3,120 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>أمان العرفج | الفخامة في نقل الأثاث والنظافة الشاملة</title>
-    <!-- Fonts & Icons -->
+    <title>أمان العرفج | الفخامة في خدمات النقل والنظافة المتكاملة</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- السايد منيو (Full Screen Glass Style) -->
-    <div class="side-menu" id="sideMenu">
-        <div class="close-btn" id="closeBtn">&times;</div>
+    <!-- السايد منيو (Modern Glass Drawer) -->
+    <aside class="side-menu" id="sideMenu">
+        <div class="side-header">
+            <div class="logo">أمان <span class="gold">العرفج</span></div>
+            <div class="close-btn" id="closeBtn">&times;</div>
+        </div>
         <nav class="side-nav">
-            <a href="#home" class="side-link">الرئيسية</a>
-            <a href="#about" class="side-link">من نحن</a>
-            <a href="#services" class="side-link">خدماتنا</a>
-            <a href="#portfolio" class="side-link">معرض أعمالنا</a>
-            <a href="#why-us" class="side-link">لماذا نحن</a>
-            <a href="#contact" class="side-link">تواصل معنا</a>
+            <a href="#home" class="side-link"><span>01</span> الرئيسية</a>
+            <a href="#about" class="side-link"><span>02</span> من نحن</a>
+            <a href="#services" class="side-link"><span>03</span> خدماتنا</a>
+            <a href="#portfolio" class="side-link"><span>04</span> معرض أعمالنا</a>
+            <a href="#why-us" class="side-link"><span>05</span> لماذا نحن</a>
+            <a href="#contact" class="side-link"><span>06</span> تواصل معنا</a>
         </nav>
-    </div>
+        <div class="side-footer">
+            <p>جميع الحقوق محفوظة لشركة أمان العرفج © 2024</p>
+        </div>
+    </aside>
 
-    <!-- Header -->
+    <!-- الهيدر الكبسولة المسنتر (Fixed & Perfect) -->
     <header class="main-header">
-        <nav class="navbar">
-            <div class="logo">
-                <div class="logo-icon-bg">
-                    <img src="images/logo.png" alt="أمان العرفج" class="actual-logo">
+        <nav class="navbar container">
+            <div class="logo-box">
+                <div class="logo-img-wrapper">
+                    <img src="images/logo.png" alt="Logo" class="main-logo">
                 </div>
-                <span class="logo-text">أمان <span class="gold-gradient">العرفج</span></span>
+                <div class="logo-text">
+                    <span class="brand-name">أمان <span class="gold">العرفج</span></span>
+                    <span class="tagline">للنقل والنظافة</span>
+                </div>
             </div>
 
             <ul class="nav-links">
                 <li><a href="#home" class="nav-item active">الرئيسية</a></li>
                 <li><a href="#about" class="nav-item">من نحن</a></li>
                 <li><a href="#services" class="nav-item">خدماتنا</a></li>
-                <li><a href="#portfolio" class="nav-item">أعمالنا</a></li>
+                <li><a href="#portfolio" class="nav-item">معرضنا</a></li>
                 <li><a href="#contact" class="nav-item">تواصل معنا</a></li>
             </ul>
 
-            <div class="header-right">
-                <a href="tel:0509566770" class="top-call-btn">
-                    <i class="fas fa-phone-alt"></i> 0509566770
+            <div class="nav-extra">
+                <a href="tel:0509566770" class="call-action">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>0509566770</span>
                 </a>
-                <div class="burger-icon" id="burgerIcon">
+                <div class="burger-menu" id="burgerIcon">
                     <span></span><span></span><span></span>
                 </div>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero Section (The Masterpiece) -->
     <section class="hero" id="home">
-        <div class="hero-bg-wrapper">
-            <div class="hero-img-bg"></div>
-            <div class="hero-overlay"></div>
-        </div>
-        
-        <div class="hero-content container">
-            <h1 class="stagger-reveal">أمان العرفج.. <br>امتياز النقل <span class="blue-text">وبريق النظافة</span></h1>
-            <p class="stagger-reveal">نحن لا ننقل الأثاث فحسب، بل ننقل ذكرياتك بكل أمان. وبخدمات النظافة العامة الاحترافية، نعيد لمنزلك بريقه المفقود بأحدث التقنيات العالمية والمعايير الفندقية التي تضمن لك بيئة صحية، نقية، ومبهرة تليق بمستوى تطلعاتك.</p>
-            
-            <div class="hero-btns stagger-reveal">
-                <a href="#services" class="btn-primary">استكشف عالمنا <i class="fas fa-arrow-left"></i></a>
-                <a href="#contact" class="btn-secondary">احجز خدمتك الآن</a>
+        <div class="hero-bg-visual">
+            <div class="overlay-gradient"></div>
+            <div class="hero-image"></div>
+            <div class="floating-blobs">
+                <div class="blob"></div>
+                <div class="blob"></div>
             </div>
         </div>
 
-        <div class="scroll-down">
-            <div class="mouse"></div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about-modern" id="about">
-        <div class="container about-grid">
-            <div class="about-visual scroll-reveal-left">
-                <div class="image-stack">
-                    <img src="images/about.png" alt="نظافة" class="img-main">
-                    <div class="experience-badge">
-                        <span class="num">10</span>
-                        <span class="txt">أعوام من الخبرة</span>
-                    </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge animate-reveal">رقم #1 في المملكة العربية السعودية</span>
+                <h1 class="animate-reveal">نصنع لك <span class="blue-glow">الانتقال الآمن</span> <br> ونرسم بريق <span class="gold-glow">النظافة</span></h1>
+                <p class="animate-reveal">أمان العرفج هي شريكك الاستراتيجي في حلول نقل الأثاث الفاخر وخدمات التعقيم والنظافة الشاملة. نحن لا ننقل مجرد قطع، بل ننقل مستقبلاً من الراحة والرفاهية، مع ضمانات حقيقية وفريق احترافي يمتلك أعلى معايير الدقة العالمية في الفك والتركيب والتغليف.</p>
+                <div class="hero-actions animate-reveal">
+                    <a href="#services" class="main-btn primary">اكتشف خدماتنا الاحترافية</a>
+                    <a href="#contact" class="main-btn secondary">استشارة مجانية الآن</a>
                 </div>
-            </div>
-
-            <div class="about-info scroll-reveal-right">
-                <span class="section-tag">قصتنا</span>
-                <h2 class="section-title">ريادة تتجاوز التوقعات في <span class="blue-gradient">خدمات المنازل</span></h2>
-                <p class="about-p">تأسست <strong>أمان العرفج</strong> لتكون الواجهة الأولى والآمنة لكل من يبحث عن الدقة المتناهية. نحن نعي تماماً أن عملية الانتقال إلى منزل جديد أو الحفاظ على نظافة المكان الحالي هي مهمة تتطلب احترافية خاصة.</p>
-                <p class="about-p">لذلك، استثمرنا في أسطول سيارات مغلق ومبطن، وفي كادر بشري مدرب على فك وتركيب أرقى أنواع الأثاث (إيكيا، ميداس، والقطع الكلاسيكية)، مع تقديم حلول نظافة عميقة تشمل جلي الرخام، تنظيف السجاد بالبخار، وتلميع الواجهات.</p>
-                
-                <div class="feature-grid">
-                    <div class="f-card">
-                        <i class="fas fa-box-open"></i>
-                        <h4>تغليف احترافي</h4>
-                        <p>استخدام 5 طبقات حماية لكل قطعة.</p>
-                    </div>
-                    <div class="f-card">
-                        <i class="fas fa-sparkles"></i>
-                        <h4>تعقيم شامل</h4>
-                        <p>مواد ألمانية صديقة للبيئة.</p>
-                    </div>
+                <div class="hero-stats animate-reveal">
+                    <div class="stat"><span class="num">+10</span><span class="lab">سنوات خبرة</span></div>
+                    <div class="stat"><span class="num">+5k</span><span class="lab">عميل سعيد</span></div>
+                    <div class="stat"><span class="num">100%</span><span class="lab">ضمان الأمان</span></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Floating Buttons -->
-    <div class="fixed-actions">
-        <a href="https://wa.me/966509566770" class="f-btn whatsapp" target="_blank">
+    <!-- About Section (Dense & Rich) -->
+    <section class="about-section" id="about">
+        <div class="container grid-container">
+            <div class="about-visual scroll-anim-left">
+                <div class="img-wrapper-complex">
+                    <img src="images/about.png" alt="About" class="main-img">
+                    
+                </div>
+            </div>
+
+            <div class="about-text scroll-anim-right">
+                <span class="sub-title">إرث من الثقة</span>
+                <h2 class="main-title">شركة أمان العرفج.. دقة لا تضاهى في <span class="blue-text">عالم الخدمات اللوجستية</span></h2>
+                <div class="rich-text">
+                    <p>منذ انطلاقتنا، وضعنا نصب أعيننا هدفاً واحداً وهو "الأمان المطلق". نحن في أمان العرفج نؤمن أن كل منزل وكل مكتب يمتلك خصوصية فريدة، لذا فإن فريقنا يتعامل مع ممتلكاتكم كأنها كنوز خاصة. نستخدم أحدث أساطيل النقل المجهزة هيدروليكياً، وتقنيات تغليف خماسية الطبقات تضمن سلامة أثاثك من أصغر خدش.</p>
+                    <p>أما في خدمات النظافة، فنحن نتجاوز المفهوم التقليدي. نحن نستخدم أنظمة تعقيم فندقية وأجهزة تنظيف بالبخار ألمانية الصنع تضمن لك القضاء على 99.9% من البكتيريا، ليعود منزلك مكاناً صحياً وآمناً لعائلتك.</p>
+                </div>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-truck-moving"></i></div>
+                        <div class="f-text"><h4>أسطول مجهز</h4><p>سيارات مغلقة ومبطنة تماماً.</p></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-tools"></i></div>
+                        <div class="f-text"><h4>فك وتركيب</h4><p>فنيون متخصصون لكل أنواع الأثاث.</p></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-broom"></i></div>
+                        <div class="f-text"><h4>تعقيم فندقي</h4><p>مواد نظافة عالمية وصديقة للبيئة.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed-floating-pills">
+        <a href="https://wa.me/966509566770" class="pill whatsapp" target="_blank">
             <i class="fab fa-whatsapp"></i>
+            <span class="label">تحدث معنا</span>
         </a>
-        <a href="tel:0509566770" class="f-btn call">
+        <a href="tel:0509566770" class="pill call">
             <i class="fas fa-phone-alt"></i>
+            <span class="label">اتصل بنا</span>
         </a>
     </div>
 
